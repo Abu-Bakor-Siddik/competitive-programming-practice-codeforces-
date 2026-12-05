@@ -31,7 +31,7 @@ signed main(){
     cout<<"Even: "<<even<<endl;
     cout<<"Odd: "<<odd<<endl;
     cout<<"Positive: "<<positive<<endl;
-    cout<<"Negetive: "<<negative<<endl;
+    cout<<"Negative: "<<negative<<endl;
     
 
 }
